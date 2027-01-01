@@ -1,4 +1,4 @@
-{% set version = "2.0.1" %}
+{% set version = "2.0.3" %}
 
 package:
   name: imagesize
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/i/imagesize/imagesize-{{ version }}.tar.gz
-  sha256: b2ba6a4dea487a7ebcd53248d3476aca449d30db12a2dde5e0c5ca9624fd77e5
+  sha256: b8ab763e4ccac42ba1c74a8de03beecb663ec2a826bc3394c939e97980880608
 
 build:
   noarch: python
